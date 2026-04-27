@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>EdSmart | Smart Learning platform</title>
+<link rel="stylesheet" href="style.css" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+</head>
+<!-- <style>
+body {
+  background-image: url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1600");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 50vh;
+  margin: 0;
+}
+</style> -->
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <h2>EdSmart</h2>
+  <ul>
+    <li onclick="show('home')">Home</li>
+    <li onclick="show('courses')">Courses</li>
+    <li onclick="show('dashboard')">Dashboard</li>
+    <li onclick="show('quiz')">Quiz</li>
+    <li onclick="show('community')">Community</li>
+    <li onclick="show('about')">About</li>
+  </ul>
+  <a class="btn" href="Login.html">Login</a>
+</nav>
+
+<!-- HOME -->
+<div id="home" class="page">
+<section class="hero">
+  <div>
+    <h1>Smart Learning,<br><span>Bright Future</span></h1>
+    <p>Education Smart Learning empowers smart minds through innovative, interactive, and accessible digital education.</p>
+    <button onclick="show('courses')">Explore Courses</button>
+  </div>
+  <img src="https://tavtechsolutions.com/wp-content/uploads/2024/08/educationbring.webp" alt="NO IMG" height="400px" width="800px">
+</section>
+</div>
+
+<!-- COURSES -->
+<div id="courses" class="page" style="display:none">
+<section class="section">
+<h2>Popular Courses</h2>
+<div class="courses">
+
+<div class="card">
+  <img src="https://cdn-icons-png.flaticon.com/512/919/919828.png">
+  <h3>Web Development</h3>
+  <p>HTML, CSS, JavaScript</p>
+  <div class="progress"><div style="width:60%"></div></div>
+  <button>Continue Learning</button>
+</div>
+
+<div class="card">
+  <img src="https://cdn-icons-png.flaticon.com/512/919/919852.png">
+  <h3>Python Basics</h3>
+  <p>Programming Foundations</p>
+  <div class="progress"><div style="width:45%"></div></div>
+  <button>Continue Learning</button>
+</div>
+
+<div class="card">
+  <img src="https://cdn-icons-png.flaticon.com/512/4248/4248443.png">
+  <h3>DBMS Essentials</h3>
+  <p>Database Management</p>
+  <div class="progress"><div style="width:30%"></div></div>
+  <button>Continue Learning</button>
+</div>
+
+</div>
+</section>
+</div>
+
+<!-- DASHBOARD -->
+<div id="dashboard" class="page" style="display:none">
+<section class="section">
+<h2>Dashboard</h2>
+
+<p>👋 Welcome back, Kajal</p>
+
+<p>📚 Courses Enrolled: 6</p>
+<p>✅ Completed Courses: 3</p>
+<p>🔥 Study Streak: 5 days</p>
+
+<p>📊 Overall Progress:</p>
+<div class="progress"><div style="width:68%"></div></div>
+
+<p>⏱️ Total Study Time: 12 hours</p>
+
+<p>⚠️ Weak Areas:</p>
+<ul>
+  <li>SQL Joins</li>
+  <li>Recursion</li>
+</ul>
+
+<p>🎯 Today's Goal: Study 2 hours</p>
+</section>
+</div>
+
+<!-- QUIZ -->
+<div id="quiz" class="page" style="display:none">
+<section class="section">
+
+</section>
+</div>
+<h2>Quiz Zone</h2>
+
+<p>Test your knowledge and improve your skills!</p>
+
+<p><b>Question:</b> What does HTML stand for?</p>
+
+<input type="radio" name="q1"> Hyper Text Markup Language<br>
+<input type="radio" name="q1"> High Text Machine Language<br>
+<input type="radio" name="q1"> Hyper Tool Multi Language<br>
+</section>
+</div>
+
+<button>Submit Answer</button>
+
+<!-- COMMUNITY -->
+<div id="community" class="page" style="display:none">
+<section class="section">
+<h2>Community</h2>
+
+<p>💬 Ask doubts, share ideas, and learn together!</p>
+
+<input type="text" placeholder="Ask a question...">
+<button>Post</button>
+
+<h3>Recent Discussions</h3>
+
+<p>❓ How to understand DBMS normalization?</p>
+<p>💬 Use real-life examples like tables and relations.</p>
+
+<p>❓ What is recursion in DSA?</p>
+<p>💬 It's when a function calls itself.</p>
+</section>
+</div>
+
+<!-- ABOUT -->
+<div id="about" class="page" style="display:none">
+<section class="section">
+<h2>About EduSmart</h2>
+<p>EduSmart is a smart learning platform for students.</p>
+</section>
+</div>
+<footer>
+© 2026 EduSmart | Smart Learning Platform
+</footer>
+
+<script>
+function show(id){
+  document.querySelectorAll('.page').forEach(p=>p.style.display='none');
+  document.getElementById(id).style.display='block';
+}
+</script>
+
+</body>
+</html>

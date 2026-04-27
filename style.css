@@ -1,0 +1,97 @@
+
+/* ---------- GLOBAL ---------- */
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif;}
+body{background:#f6f8ff;color:#111;}
+a{text-decoration:center;color:inherit;}
+button{cursor:pointer;border:none}
+
+/* ---------- NAVBAR ---------- */
+nav{
+  background:#fff;
+  padding:15px 40px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  box-shadow:0 5px 20px rgba(0,0,0,.05);
+}
+nav h2{color:#4f46e5}
+nav ul{display:flex;gap:25px;list-style:none}
+nav ul li{cursor:pointer}
+nav .btn{background:#4f46e5;color:#fff;padding:8px 18px;border-radius:8px}
+
+/* ---------- HERO ---------- */
+.hero{
+  display:flex;
+  padding:60px 40px;
+  align-items:center;
+  justify-content:space-between;
+}
+.hero h1{font-size:48px;margin-bottom:15px}
+.hero span{color:#4f46e5}
+.hero p{color :#555;margin-bottom:25px}
+.hero button{
+  background:#4f46e5;
+  color:#fff;
+  padding:12px 25px;
+  border-radius:10px;
+  font-size:16px;
+}
+.hero-section {
+  position: relative;
+  height: 500px;
+}
+
+/* ---------- COURSE SECTION ---------- */
+.section{padding:40px}
+.section h2{margin-bottom:20px}
+
+.courses{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+
+.card{
+  background:#fff;
+  padding:20px;
+  border-radius:15px;
+  box-shadow:0 10px 25px rgba(0,0,0,.06);
+  transition:.3s;
+}
+.card:hover{color:#e5e7eb}
+
+.card img{
+  width:60px;
+  height:60px;
+  margin-bottom:15px;
+}
+
+.progress{
+  height:8px;
+  background:#e5e7eb;
+  border-radius:20px;
+  overflow:hidden;
+  margin:10px 0;
+}
+.progress div{
+  height:100%;
+  background:#4f46e5;
+}
+
+.card button{
+  margin-top:10px;
+  width:100%;
+  background:#eef2ff;
+  color:#4f46e5;
+  padding:8px;
+  border-radius:8px;
+}
+
+/* ---------- FOOTER ---------- */
+footer{
+  background:#fff;
+  padding:20px;
+  text-align:center;
+  color:#555;
+  margin-top:40px;
+}

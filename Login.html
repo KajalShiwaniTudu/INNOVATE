@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>EduNex | Login</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:#eef2ff;
+  font-family:Arial, sans-serif;
+}
+
+.login-box{
+  background:#fff;
+  width:320px;
+  padding:30px;
+  border-radius:12px;
+  box-shadow:0 15px 30px rgba(0,0,0,.1);
+  text-align:center;
+}
+
+.login-box h2{
+  margin-bottom:20px;
+  color:#4f46e5;
+}
+
+.login-box input{
+  width:100%;
+  padding:10px;
+  margin-bottom:15px;
+  border:1px solid #ccc;
+  border-radius:6px;
+}
+
+.login-box button{
+  width:100%;
+  padding:10px;
+  background:#4f46e5;
+  color:white;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+  margin-bottom:10px;
+}
+
+.login-box button:hover{
+  background:#4338ca;
+}
+
+.login-box .signup{
+  background:#e0e7ff;
+  color:#4f46e5;
+}
+
+#msg{
+  font-size:14px;
+  color:red;
+  margin-top:10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="login-box">
+  <h2>Login to EdSmart</h2>
+
+  <input type="email" id="email" placeholder="Email">
+  <input type="password" id="password" placeholder="Password">
+
+  <button onclick="login()">Login</button>
+  <button class="signup" onclick="signup()">Sign Up</button>
+
+  <p id="msg"></p>
+</div>
+
+<!-- Firebase Auth Script -->
+<script type="module" src="js/firebase-auth.js"></script>
+
+</body>
+</html>
